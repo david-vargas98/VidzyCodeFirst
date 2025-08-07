@@ -54,6 +54,11 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Genre.cs" />
+    <Compile Include="Migrations\202508070814236_AddVideosAndGenresTables.cs" />
+    <Compile Include="Migrations\202508070814236_AddVideosAndGenresTables.Designer.cs">
+      <DependentUpon>202508070814236_AddVideosAndGenresTables.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Video.cs" />
@@ -62,6 +67,11 @@
   <ItemGroup>
     <None Include="App.config" />
     <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Migrations\202508070814236_AddVideosAndGenresTables.resx">
+      <DependentUpon>202508070814236_AddVideosAndGenresTables.cs</DependentUpon>
+    </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
