@@ -62,6 +62,10 @@
     <Compile Include="Migrations\202508070823246_PoppulateGenresTable.Designer.cs">
       <DependentUpon>202508070823246_PoppulateGenresTable.cs</DependentUpon>
     </Compile>
+    <Compile Include="Migrations\202508070851581_AddClassificationToVideo.cs" />
+    <Compile Include="Migrations\202508070851581_AddClassificationToVideo.Designer.cs">
+      <DependentUpon>202508070851581_AddClassificationToVideo.cs</DependentUpon>
+    </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -78,6 +82,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Migrations\202508070823246_PoppulateGenresTable.resx">
       <DependentUpon>202508070823246_PoppulateGenresTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202508070851581_AddClassificationToVideo.resx">
+      <DependentUpon>202508070851581_AddClassificationToVideo.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
