@@ -22,5 +22,10 @@ namespace VidzyCodeFirst
         public Genre Genre { get; set; }
         public int GenreId { get; set; }
         public Classification Classification { get; set; }
+        public ICollection<Tag> Tags { get; set; }
+        public Video()
+        {
+            Tags = new HashSet<Tag>();
+        }
     }
 }
