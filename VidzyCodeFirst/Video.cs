@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace VidzyCodeFirst
 {
-    public enum Classification
+    // In C#, enums uses int by default, so we change it to byte so that we can store it into the DB as tinyint
+    public enum Classification : Byte
     {
         Silver = 1,
         Gold = 2,
