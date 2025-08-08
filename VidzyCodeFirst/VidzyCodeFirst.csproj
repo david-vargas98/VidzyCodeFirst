@@ -54,6 +54,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="EntityConfigurations\GenreConfiguration.cs" />
+    <Compile Include="EntityConfigurations\TagConfigurations.cs" />
     <Compile Include="EntityConfigurations\VideoConfiguration.cs" />
     <Compile Include="Genre.cs" />
     <Compile Include="Migrations\202508070814236_AddVideosAndGenresTables.cs" />
@@ -72,9 +73,14 @@
     <Compile Include="Migrations\202508080817499_UpdateVideoAndGenreTables.Designer.cs">
       <DependentUpon>202508080817499_UpdateVideoAndGenreTables.cs</DependentUpon>
     </Compile>
+    <Compile Include="Migrations\202508081527340_AddVideoAndTagColumnsAndRelationships.cs" />
+    <Compile Include="Migrations\202508081527340_AddVideoAndTagColumnsAndRelationships.Designer.cs">
+      <DependentUpon>202508081527340_AddVideoAndTagColumnsAndRelationships.cs</DependentUpon>
+    </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tag.cs" />
     <Compile Include="Video.cs" />
     <Compile Include="VidzyContext.cs" />
   </ItemGroup>
@@ -94,6 +100,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Migrations\202508080817499_UpdateVideoAndGenreTables.resx">
       <DependentUpon>202508080817499_UpdateVideoAndGenreTables.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202508081527340_AddVideoAndTagColumnsAndRelationships.resx">
+      <DependentUpon>202508081527340_AddVideoAndTagColumnsAndRelationships.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
