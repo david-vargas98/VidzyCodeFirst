@@ -18,8 +18,9 @@ namespace VidzyCodeFirst.EntityConfigurations
                 .IsRequired() // not null
                 .HasMaxLength(255);
 
-            Property(v => v.GenreId) // by convention, Genre is mapped to GenreId as foreign key, so we just need to configure it here
-                .IsRequired(); // not null
+            HasRequired(v => v.Genre) // Video must have a Genre
+                .WithMany(g => g.Videos) // Genre can have many Videos
+                .HasForeignKey(v => v.GenreId); // Foreign key in Video table is GenreId
         }
     }
 }
