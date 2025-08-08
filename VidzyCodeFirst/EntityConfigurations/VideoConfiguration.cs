@@ -17,10 +17,20 @@ namespace VidzyCodeFirst.EntityConfigurations
             Property(v => v.Name)
                 .IsRequired() // not null
                 .HasMaxLength(255);
-
+            
+            // 4. Configure/Override relationships
             HasRequired(v => v.Genre) // Video must have a Genre
                 .WithMany(g => g.Videos) // Genre can have many Videos
                 .HasForeignKey(v => v.GenreId); // Foreign key in Video table is GenreId
+
+            HasMany(v => v.Tags)
+                .WithMany(t => t.Videos)
+                .Map(m =>
+                {
+                    m.ToTable("VideoTags");
+                    m.MapLeftKey("VideoId");
+                    m.MapRightKey("TagId");
+                });
         }
     }
 }
