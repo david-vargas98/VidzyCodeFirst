@@ -53,6 +53,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="EntityConfigurations\GenreConfiguration.cs" />
+    <Compile Include="EntityConfigurations\VideoConfiguration.cs" />
     <Compile Include="Genre.cs" />
     <Compile Include="Migrations\202508070814236_AddVideosAndGenresTables.cs" />
     <Compile Include="Migrations\202508070814236_AddVideosAndGenresTables.Designer.cs">
@@ -65,6 +67,10 @@
     <Compile Include="Migrations\202508070851581_AddClassificationToVideo.cs" />
     <Compile Include="Migrations\202508070851581_AddClassificationToVideo.Designer.cs">
       <DependentUpon>202508070851581_AddClassificationToVideo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202508080817499_UpdateVideoAndGenreTables.cs" />
+    <Compile Include="Migrations\202508080817499_UpdateVideoAndGenreTables.Designer.cs">
+      <DependentUpon>202508080817499_UpdateVideoAndGenreTables.cs</DependentUpon>
     </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Program.cs" />
@@ -85,6 +91,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Migrations\202508070851581_AddClassificationToVideo.resx">
       <DependentUpon>202508070851581_AddClassificationToVideo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202508080817499_UpdateVideoAndGenreTables.resx">
+      <DependentUpon>202508080817499_UpdateVideoAndGenreTables.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
